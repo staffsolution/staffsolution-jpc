@@ -10,6 +10,7 @@ layout: default
 
 | 日付 | Zoomを見る | 議事録 |
 |------|------------|--------|
+| 2026-12-11 | <a href="https://us06web.zoom.us/rec/share/-JLXX8B1jy_KlYNE2n8Du6Qc-ArLIqLbY44o_pL6B5vYUfCw29p_r5SNQwVxK2x7.zjAf80lwUSjN5-gX" target="_blank" rel="noopener noreferrer">Zoomを見る ↗</a> | [グループコンサル議事録](./20261211_グルコン議事録) |
 | 2026-12-04 | <a href="https://us06web.zoom.us/rec/share/WG_qjBzm03bQzoBVtoNH8ZNV-9HQ0N193j1s8BA5WT1Q8WXJIHM_7DUQhg3_OoA1.qREPyn4LNmWGHQPq" target="_blank" rel="noopener noreferrer">Zoomを見る ↗</a> | [グループコンサル議事録](./20261204_グルコン議事録) |
 | 2026-11-27 | <a href="https://us06web.zoom.us/rec/share/zZb4aXm-0ZqHcbAmS9iWjbIVEG-CQYv0u8_CGTbCG6SXYF2lEK3kDQuh5uFZ831h.eYLFJv8FKKRS3LwX" target="_blank" rel="noopener noreferrer">Zoomを見る ↗</a> | [グループコンサル議事録](./20261127_グルコン議事録) |
 | 2026-11-20 | <a href="https://us06web.zoom.us/rec/share/Vqwspz85bqww8sXjCPcR9UdmmJfE4USJ7I1PXzcxsmFmVNg3-b2cJ577989QBZ21.91VHMA1YSFsABJSx" target="_blank" rel="noopener noreferrer">Zoomを見る ↗</a> | [グループコンサル議事録](./20261120_グルコン議事録) |
